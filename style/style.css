@@ -1,0 +1,155 @@
+/*INDEX PAGE*/
+
+
+body {
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    background-color: rgb(196, 196, 196);
+}
+/*Text*/
+
+.Title_Text {
+    padding: 10px;
+    font-size: 2.3em;
+}
+
+.Instruction_Text {
+    padding: 10px;
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+/*Divs*/
+
+.Instruction_Container {
+    background-color: #f2f2f2;
+    border: none;
+    border-radius: 0px;
+    width: 70%;
+    padding: 10px;
+    
+    margin: auto;          /*Centering horizontally and vertically*/
+    margin-top: 150px;
+
+}
+
+/*Buttons*/
+.Green_Button{
+    background-color: rgb(116, 145, 86);  /*General stuff*/
+    color: white;
+    border-radius: 10px;
+    border: none;
+    
+    font-family: 'Courier New', Courier, monospace;  /*Font stuff*/
+    font-size: 1.2em;
+    
+    padding: 10px 30px; /*Location stuff*/
+    margin: 20px;
+}
+
+.Green_Button:hover {
+    background-color: rgb(78, 99, 58);
+}
+
+
+/*LEVEL 1 PAGE*/
+
+#Level1_Body {
+    background-color: #86d0fd;
+}
+
+/*Level Counter*/
+.Level_Counter {
+    font-size: 1.2em;       /*Font stuff*/
+    font-weight: bold;
+
+    position: absolute;    /*Positioning*/
+    top: 10px;
+    right: 10px;
+    
+    padding: 10px;         /*Styling*/
+    background-color: #f2f2f2;
+}
+
+/*Pop-ups*/
+.Pop-up_Title {
+    font-size: 3em;       /*Font stuff*/
+}
+
+.Pop-up_Text {
+    font-size: 1.5em;       /*Font stuff*/
+}
+
+#Countdown_Message {
+    font-size: 3em;
+}
+
+#Pop-up_Instructions {
+    background-color: #c5a8ff;
+}
+
+#Pop-up_Instructions_Text {
+    color: rgb(156, 1, 1);
+}
+
+
+/*LEVEL 2 PAGE*/
+#Level2_Body {
+    background-color: rgb(255, 166, 184);
+}
+
+#Level2_Button {
+    position: absolute;
+    top: 350px;
+    left: 50%;
+    transform: translate(-50%, 0%);
+    background-color: rgb(176, 60, 60);
+    color: rgb(252, 249, 249);
+    transition: padding .5s;
+}
+
+#Level2_Button:hover {
+    background-color: rgb(149, 48, 48);
+    padding: 20px 40px;
+}
+
+/*LEVEL 3 PAGE*/
+#Level3_Body {
+    background-color: rgb(190, 190, 190);
+}
+
+#Warningtext {
+    color: rgb(152, 0, 0);
+    font-size: 1.2em;
+}
+
+#Circle_Canvas {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+}
+
+
+#Circle_Button {
+    border-radius: 50px;
+    border: none;
+    width: 50px;
+    height: 50px;
+    background-color: rgb(255, 30, 0);
+    position: absolute;
+    transition: width 2s, height 2s, border-radius 2s;
+
+}
+
+#Circle_Button:Hover {
+    width: 100px;
+    height: 100px;
+    border-radius: 100px;
+}
+
+
+/*SUCCESS PAGE*/
+
+#Success_Body {
+    background-color: rgb(73, 199, 206);
+}
